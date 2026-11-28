@@ -1,0 +1,55 @@
+{
+ "effective": "November 27, 2026",
+ "name": "Mangeris4ThePeople",
+ "email": "mangeris4thepeople2026@gmail.com",
+ "sections": [
+  {
+   "h": "Who we are",
+   "p": [
+    "This policy explains what Mangeris4ThePeople collects when you use this website, why, and what you can do about it. It took effect on November 27, 2026. Questions about this policy can go to mangeris4thepeople2026@gmail.com."
+   ]
+  },
+  {
+   "h": "Information you send us",
+   "p": [
+    "When you use the Join and Volunteer forms, we receive your name, email address, ZIP code, phone number if you give it, and how you would like to help, and which form you used.",
+    "Each signup is saved in the campaign's database, which is hosted by Neon. We use it only to contact you about the campaign and the ways you said you want to help.",
+    "We do not sell your information, and we do not share it with advertisers."
+   ]
+  },
+  {
+   "h": "Analytics",
+   "p": [
+    "We use Vercel Web Analytics, a cookieless tool provided by our host. It sets no cookies and stores nothing in your browser. Visitors are counted with a hash that resets every day, so a visit cannot be tied to a person or followed over time."
+   ]
+  },
+  {
+   "h": "Hosting and outside services",
+   "p": [
+    "The site is hosted on Vercel, and every page is served over HTTPS. Like any web host, Vercel receives your IP address and browser details when your browser requests a page.",
+    "Your browser also loads content from Google Fonts, for the site's typography. Those providers receive your IP address and browser details when that content loads, under their own privacy policies.",
+    "Donations are made on PayPal's website, not on this site. PayPal collects and processes your payment details under its own privacy policy, and the campaign receives the contribution details that federal law requires it to keep.",
+    "Links to our social media pages and other websites take you to sites with their own privacy practices."
+   ]
+  },
+  {
+   "h": "Your choices",
+   "p": [
+    "You can ask us to tell you what we hold about you, correct it, or delete it. To make a request, email mangeris4thepeople2026@gmail.com.",
+    "We keep form submissions only as long as we need them to respond and to keep business records, and we delete them on request unless the law requires us to keep them."
+   ]
+  },
+  {
+   "h": "Children",
+   "p": [
+    "This site is not directed to children under 13, and we do not knowingly collect their information."
+   ]
+  },
+  {
+   "h": "Changes",
+   "p": [
+    "If we change what this site collects, we will update this page and its effective date."
+   ]
+  }
+ ]
+}
