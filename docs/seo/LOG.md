@@ -13,7 +13,7 @@ Numbers (Google Search Console, URL-prefix property https://mangeris4thepeople.c
 
 Changes:
 1. Rule fix: removed the three hyperlinks from this site to checkyourrepresentative.com (home plank 04 link, home closing call to action button, source link on /issues/your-vote-on-every-bill). Standing rule: never link CYR to M4TP or the reverse. The plank text naming the tool stays as written.
-2. Titles now 60 characters or less and descriptions 110 to 155 on all 13 sitemap pages (12 of 13 titles or descriptions were over the limits at baseline). New titles keep both "Doug Mangeris" and "Douglas Mangeris". /issues title now leads with "Douglas Mangeris Policies" for the query douglas mangeris policies (28 days: 33.0). /issues/your-vote-on-every-bill title no longer uses the CheckYourRepresentative name, so this page does not compete with that site's own brand search. Every description restates facts already on the page and its cited sources; no new facts.
+2. Titles now 60 characters or less and descriptions 110 to 155 on all 13 sitemap pages (before this change 12 of 13 pages had a title or description over those limits). New titles keep both "Doug Mangeris" and "Douglas Mangeris". /issues title now leads with "Douglas Mangeris Policies" for the query douglas mangeris policies (28 days: 33.0). /issues/your-vote-on-every-bill title no longer uses the CheckYourRepresentative name, so this page does not compete with that site's own brand search. Every description restates facts already on the page and its cited sources; no new facts.
 3. Sitemap lastmod set to 2026-12-10 for the 13 changed pages; faq.html, privacy.html and llms.txt rebuilt with scripts/build_faq_privacy.py. .vercelignore keeps docs/ out of the deploy.
 
 Next candidates:
