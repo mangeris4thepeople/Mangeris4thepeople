@@ -76,7 +76,7 @@ body = "".join(f"<h2>{esc(x['h'])}</h2>" + "".join(f"<p>{esc(p)}</p>" for p in x
 main = ('<section class="top"><div class="wrap"><p class="eyebrow"><a href="/">Home</a></p><h1>Privacy policy</h1></div></section>'
         f'<article class="wrap body"><p>What this website collects, why, and what you can do about it. Effective {esc(P["effective"])}.</p>' + body + "</article>")
 build("/privacy", "Privacy Policy | Douglas Mangeris for Congress, CO-4",
-      "What this campaign website collects through the Join and Volunteer forms and analytics, how donations through PayPal work, and how to ask for your data to be deleted.",
+      "What this campaign site collects through its Join and Volunteer forms and analytics, how PayPal donations work, and how to ask for your data to be deleted.",
       "Privacy policy", main, "WebPage")
 
 # llms.txt from every page's own title and description
