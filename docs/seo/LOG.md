@@ -1,5 +1,29 @@
 # SEO log, mangeris4thepeople.com (branch site-2028)
 
+## 2026-12-17 (sprint day 14 of 45)
+
+Numbers (Google Search Console, URL-prefix property https://mangeris4thepeople.com/, data through Dec 15):
+- Last 7 days: 14 clicks, 545 impressions, CTR 2.6%, average position 7.4. Most of it falls on Dec 9 to 11, during heavy news coverage of the candidate; Dec 12 to 15 was close to zero.
+- Last 28 days: 24 clicks, 889 impressions, CTR 2.7%, average position 7.5 (baseline Dec 4: 2 clicks, 163 impressions, 8.8).
+- 7 day queries: douglas mangeris 219 impressions at 8.3; douglas mangeris colorado 107 at 7.0; doug mangeris 95 at 6.6; doug mangeris colorado 6 at 11.0; colorado 4th district results 2026 1 at 7.0. 28 days: co-4 results 1 at 10.0; douglas mangeris policies 2 at 33.0 (none in the last 7 days).
+- /2026-results: 12 impressions at 8.4 in 7 days, no clicks.
+- Indexing report (updated Dec 13): 12 indexed, 2 not indexed (one other 4xx, one discovered). Sitemap read Dec 11, 13 URLs, success.
+- Live checks Dec 17 in Doug's Chrome: Bing douglas mangeris 4, doug mangeris 2, douglas mangeris colorado 3, douglas mangeris policies 2. Google douglas mangeris policies: home 2, /issues 9. Google douglas mangeris: not in the first 8 results.
+- Vercel Web Analytics Dec 10 to 17: 86 pageviews; referrers include duckduckgo.com 10 visitors, google.com 8, bing.com 4.
+
+Changes:
+1. Accuracy: the site still showed unofficial Nov 9 returns. The Colorado Secretary of State certified the election on Nov 27, 2026. Home, /2026-results, /2028-election, /faq and llms.txt now use the certified CO-4 totals: Laubacher 187,752 (48.79%), Boebert 184,226 (47.87%), Mangeris 12,742 (3.31%), write-in Luis Galvan 88 (0.02%), 384,808 counted.
+2. /2026-results: title now "Colorado 4th District Results 2026: Official CO-4 Vote" with a matching description, a votes column, a table of votes in all 21 counties, and FAQs on the margin, certification and county split (with FAQPage JSON-LD). Home links to it next to the results chart.
+
+Sources:
+- https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralCandidateResults.xlsx (official candidate results by county)
+- https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html (certified Nov 27, 2026)
+
+Next candidates:
+1. /issues and the three issue pages under 250 words: only Doug's own stated positions or primary sourced facts, after he supplies or approves them.
+2. Recheck colorado 4th district results 2026 and co-4 results on /2026-results after recrawl.
+3. Recheck the 2028 candidate list on /2028-election (dated Nov 20, 2026).
+
 ## 2026-12-10 (sprint day 7 of 45)
 
 Numbers (Google Search Console, URL-prefix property https://mangeris4thepeople.com/, data through Dec 7):
