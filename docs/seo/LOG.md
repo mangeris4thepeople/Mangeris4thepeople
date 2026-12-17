@@ -14,6 +14,7 @@ Numbers (Google Search Console, URL-prefix property https://mangeris4thepeople.c
 Changes:
 1. Accuracy: the site still showed unofficial Nov 9 returns. The Colorado Secretary of State certified the election on Nov 27, 2026. Home, /2026-results, /2028-election, /faq and llms.txt now use the certified CO-4 totals: Laubacher 187,752 (48.79%), Boebert 184,226 (47.87%), Mangeris 12,742 (3.31%), write-in Luis Galvan 88 (0.02%), 384,808 counted.
 2. /2026-results: title now "Colorado 4th District Results 2026: Official CO-4 Vote" with a matching description, a votes column, a table of votes in all 21 counties, and FAQs on the margin, certification and county split (with FAQPage JSON-LD). Home links to it next to the results chart.
+3. Results tables sized for phones (css/pages.css); /about cites the official results file for the 2026 margin; sitemap lastmod 2026-12-17 on the 5 changed pages.
 
 Sources:
 - https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralCandidateResults.xlsx (official candidate results by county)

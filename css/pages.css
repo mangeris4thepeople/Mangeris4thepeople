@@ -49,6 +49,8 @@ td:last-child, th:last-child { text-align: right; font-weight: 800; }
 .note a { text-decoration-color: var(--gold); }
 .body p a, .faq dd a { font-weight: 700; text-decoration-color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: 3px; }
 @media (max-width: 480px) { .votes th, .votes td { padding: 9px 5px; font-size: 14px; } .votes th { font-size: 10px; letter-spacing: 0.02em; } .votes th:first-child, .votes td:first-child { padding-left: 0; } }
+@media (max-width: 400px) { .county th, .county td { padding: 8px 2px; font-size: 13px; } .county th { font-size: 9px; letter-spacing: 0; } }
+@media (max-width: 350px) { .county th, .county td { font-size: 12px; padding: 8px 1px; } .county th { font-size: 8px; } }
 .note { font-size: 13px; color: var(--muted); margin-top: 8px; }
 .cta { background: var(--deep); color: #fff; padding: 52px 0; }
 .cta .wrap { max-width: 1180px; }
