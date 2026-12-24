@@ -1,5 +1,31 @@
 # SEO log, mangeris4thepeople.com (branch site-2028)
 
+## 2026-12-24 (sprint day 21 of 45)
+
+Numbers (Google Search Console, URL-prefix property https://mangeris4thepeople.com/, data through Dec 22):
+- Last 7 days: 1 click, 63 impressions, CTR 1.6%, average position 8.6 (Dec 17 run: 14 clicks, 545 impressions, 7.4; that week was lifted by heavy news coverage Dec 9 to 11).
+- Last 28 days: 25 clicks, 874 impressions, CTR 2.9%, average position 7.6 (baseline Dec 4: 2 clicks, 163 impressions, 8.8).
+- 7 day queries: doug mangeris 11 impressions at 10.0; douglas mangeris 7 at 14.7; doug mangeris colorado 3 at 10.0; 2028 us house colorado district 4 general election 2 at 7.0; how many votes did she lose by 2 at 8.0; douglas mangeris policies 1 at 2.0; how close was the race 1 at 4.0; douglas mangeris views 1 at 6.0; colorado district 4 results 2026 1 at 14.0.
+- 7 day pages: / 37 impressions at 9.5; /2026-results 14 at 9.6; /faq 10 at 4.0; /issues 3 at 6.3.
+- Indexing report: 13 indexed, 1 not indexed (other 4xx). Sitemap read Dec 23, 13 URLs, success.
+- Live checks Dec 24 in Doug's Chrome: Google douglas mangeris and doug mangeris, site not in the results shown (page one is Ballotpedia, news, FEC and directories). Bing douglas mangeris 5, doug mangeris 3, douglas mangeris colorado 4.
+- Vercel Web Analytics Dec 17 to 24: 41 pageviews, 31 visitors; referrers: direct 30 visitors, google.com 1.
+- Live crawl: 13 URLs all 200, titles 60 or less, descriptions 110 to 155, one h1, canonicals, valid JSON-LD, no broken internal links. Under 250 words: /issues 191, /issues/no-lobbyist-money 208, /issues/constitution-and-second-amendment 239, /issues/50-page-bills 247.
+
+Changes:
+1. /2026-results: new quick answer "How many votes did Lauren Boebert lose by in 2026?" (3,526 votes, 184,226 to 187,752, 0.92 points of 384,808) in the page and its FAQPage JSON-LD, for the query how many votes did she lose by (8.0). The short answer now names the race as the 2026 U.S. House general election results for Colorado District 4 (CO-4), for colorado district 4 results 2026 (14.0). Same certified figures already on the page; no new facts.
+2. /issues (191 words, now about 360): an opening line naming Doug's office and race (wording already used on every issue page) and one quote per policy, copied word for word from that policy's own page. For douglas mangeris policies and douglas mangeris views. No new positions.
+3. faq.html rebuilt with scripts/build_faq_privacy.py (33 answers); sitemap lastmod 2026-12-24 for /issues, /2026-results and /faq.
+
+Sources (figures already on /2026-results):
+- https://www.sos.state.co.us/pubs/elections/Results/2026/2026GeneralCandidateResults.xlsx
+- https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+
+Next candidates:
+1. Doug to confirm the site's statements about him and the 2028 campaign are current (Google brand page one is now news and directories).
+2. The three issue pages under 250 words: only Doug's own stated positions or primary sourced facts, after he supplies them.
+3. Recheck results searches on /2026-results and douglas mangeris policies on /issues after recrawl.
+
 ## 2026-12-17 (sprint day 14 of 45)
 
 Numbers (Google Search Console, URL-prefix property https://mangeris4thepeople.com/, data through Dec 15):
