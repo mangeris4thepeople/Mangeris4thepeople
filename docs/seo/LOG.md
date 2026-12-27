@@ -1,5 +1,23 @@
 # SEO log, mangeris4thepeople.com (branch site-2028)
 
+## 2026-12-27 (sprint day 24 of 45, Sunday scoreboard)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-27 in Chrome, data to Dec 25):
+- 28 days: 25 clicks, 835 impressions, average position 7.6 (baseline 2026-12-04: 2 clicks, 163 impressions, 8.8).
+- 7 days: 1 click, 29 impressions, average position 9.6.
+- douglas mangeris: 28 days 366 impressions at 8.1; 7 days 5 at 14.8. doug mangeris, douglas mangeris colorado, douglas mangeris policies: no 7 day rows.
+- Live checks in Doug's Chrome (can be personalized): Google "douglas mangeris" and "doug mangeris" not in the top 10 (page one is Ballotpedia, news, FEC, OpenSecrets and social profiles). Bing: douglas mangeris 4, doug mangeris 5, douglas mangeris policies 2.
+- Bing Webmaster Tools: sitemap crawled 2026-12-24, 13 URLs, success.
+- Tier B+: 2 searches (douglas mangeris 8.1, doug mangeris colorado 12.0 over 28 days).
+- Live sitemap crawl (13 URLs): all 200, titles and descriptions within limits; /issues/50-page-bills 247 words, /issues/constitution-and-second-amendment 239, /issues/no-lobbyist-money 208.
+
+Changes: none to the site tonight. Person JSON-LD already carries sameAs for X, Ballotpedia and the FEC record. The remaining work needs Doug: his own words for the three short issue pages, and confirmation that the 2028 candidate list (as of Nov 20, 2026) is still current.
+
+Next candidates:
+1. Three issue pages under 250 words, with Doug's own positions.
+2. Recheck the 2028 candidate list on /2028-election against new filings.
+3. Recheck douglas mangeris on Google after Bing and Google recrawl.
+
 ## 2026-12-24 (sprint day 21 of 45)
 
 Numbers (Google Search Console, URL-prefix property https://mangeris4thepeople.com/, data through Dec 22):
