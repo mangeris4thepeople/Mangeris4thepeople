@@ -1,5 +1,21 @@
 # SEO log, mangeris4thepeople.com (branch site-2028)
 
+## 2026-12-28 (sprint day 25 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2026-12-28 in Chrome):
+- 28 days: 25 clicks, 835 impressions, average position 7.6 (baseline 2026-12-04: 2 clicks, 163 impressions, 8.8).
+- 7 days: 1 click, 26 impressions, average position 7.0. Search Console reports home page impressions down 78% against the prior period; URL Inspection says the home page is indexed, and the Pages report shows 13 indexed, 1 not indexed.
+- douglas mangeris: 28 days 366 impressions at 8.1, 7 days 5 at 8.4. doug mangeris (28 days 6.8 on 140), douglas mangeris colorado (7.2 on 120), douglas mangeris policies (2.0 on 1): no 7 day rows.
+- Live checks in Doug's Chrome (can be personalized): Google "doug mangeris" not in the top 10 (news, Ballotpedia, FEC, OpenSecrets and social profiles). Bing: doug mangeris 5, douglas mangeris colorado 4, douglas mangeris policies 2.
+- Live sitemap crawl (13 URLs): all 200, titles and descriptions within limits; /issues/50-page-bills 247 words, /issues/constitution-and-second-amendment 239, /issues/no-lobbyist-money 208.
+
+Changes: none to the site tonight. The three short issue pages need Doug's own words.
+
+Next candidates:
+1. Three issue pages under 250 words, with Doug's own positions.
+2. Recheck the 2028 candidate list on /2028-election against new filings.
+3. Recheck doug mangeris on Google after recrawl.
+
 ## 2026-12-27 (sprint day 24 of 45, Sunday scoreboard)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-27 in Chrome, data to Dec 25):
