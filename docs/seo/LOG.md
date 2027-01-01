@@ -1,5 +1,19 @@
 # SEO log, mangeris4thepeople.com (branch site-2028)
 
+## 2027-01-01 (sprint day 29 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2027-01-01 in Chrome):
+- 28 days: 23 clicks, 799 impressions, average position 7.3 (17 queries). douglas mangeris 345 at 8.0, doug mangeris 135 at 6.3, douglas mangeris colorado 117 at 6.8, doug mangeris colorado 11 at 12.0.
+- 7 days: 0 clicks, 8 impressions, average position 11.1 (douglas mangeris 2 at 5.5). Search interest in the names has fallen to almost nothing in the last two weeks; the live home page answers 200 with index, follow, the canonical and robots.txt unchanged, so this is lower demand, not a crawl or index problem.
+- Tier B+ on page one: 1 of 2.
+
+Changes: none to the site (no change with a clear evidence and truth basis; the issue pages still wait for Doug's own words).
+
+Next 3 candidates
+1. Issue pages: more text in Doug's own words when he supplies it.
+2. Watch the brand searches for 7 day rows.
+3. Keep the sitemap and IndexNow current after any content change.
+
 ## 2026-12-31 (sprint day 28 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2026-12-31 in Chrome):
