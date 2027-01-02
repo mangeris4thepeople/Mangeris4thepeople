@@ -1,5 +1,20 @@
 # SEO log, mangeris4thepeople.com (branch site-2028)
 
+## 2027-01-02 (sprint day 30 of 45)
+
+Numbers (Google Search Console, URL-prefix property, read 2027-01-02 in Chrome):
+- 28 days: 23 clicks, 785 impressions, average position 7.3 (17 queries). douglas mangeris 331 at 8.0, doug mangeris 135 at 6.3, douglas mangeris colorado 117 at 6.8, doug mangeris colorado 11 at 12.0.
+- 7 days: 0 clicks, 10 impressions, average position 7.0 (douglas mangeris 3 at 5.3). Name search demand stays low after the election.
+- Tier B (doug mangeris, douglas mangeris colorado, douglas mangeris policies): no 7 day rows, so 0 of 3 count by the 7 day rule; all three are on page one over 28 days. Tier B+ on page one: 1 of 2 (douglas mangeris 5.3 over 7 days; doug mangeris colorado no 7 day row).
+- Live sitemap crawl (13 URLs): all 200; the same three issue pages under 250 words wait for Doug's own words.
+
+Changes: none to the site.
+
+Next 3 candidates
+1. Issue pages: more text in Doug's own words when he supplies it.
+2. Watch the brand searches for 7 day rows.
+3. Keep the sitemap and IndexNow current after any content change.
+
 ## 2027-01-01 (sprint day 29 of 45)
 
 Numbers (Google Search Console, URL-prefix property, read 2027-01-01 in Chrome):
